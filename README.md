@@ -8,7 +8,7 @@ First-year B.Tech Computer Science and AI student at Rishihood University, Sonip
 | --- | --- | --- |
 | [LearnSphere](https://github.com/ayusdoge/LearnSphere) | Offline AI study companion for Classes 6–12, running Gemma 4 locally. Hacktoberfest team project. | React, FastAPI, Ollama |
 | [PyVoice Tutor](https://github.com/ayusdoge/pyvoice-tutor) · [demo](https://pyvoice-tutor.vercel.app) | Turns spoken English or Hinglish into Python and runs it in the browser | React, TypeScript, Pyodide |
-| [From Cursor to Cinema](https://github.com/ayusdoge/cursor-to-cinema) | A portfolio told as a scroll-driven short film | three.js, Vite |
+| [From Cursor to Cinema](https://github.com/ayusdoge/cursor-to-cinema) · [live](https://websiteproj-ecru.vercel.app) | A portfolio told as a scroll-driven short film | three.js, Vite |
 | [TokenScope](https://github.com/ayusdoge/TokenScope) · [demo](https://tokenscope-indol.vercel.app/) | Shows how text becomes tokens, IDs and feature vectors | React, Vite |
 | [MiniGoogle](https://github.com/ayusdoge/minigoogle-pageRankAlgorithm) | PageRank against keyword search, one iteration at a time | JavaScript |
 | [Morrow](https://github.com/ayusdoge/Morrow) · [demo](https://morrow-lilac.vercel.app) | Music player for your own audio files | JavaScript, IndexedDB |
