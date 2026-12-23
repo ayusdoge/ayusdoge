@@ -1,27 +1,23 @@
-# 💫 About Me:
-doge projects coming soon...
+# Hi, I'm Ayush Rawat
 
+First-year B.Tech Computer Science and AI student at Rishihood University, Sonipat. I build local-first AI tools and interactive web projects, and I edit video.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayusdoge) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayus123gg@gmail.com) 
+## Projects
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ayusdoge&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ayusdoge&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ayusdoge&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [LearnSphere](https://github.com/ayusdoge/LearnSphere) | Offline AI study companion for Classes 6–12, running Gemma 4 locally. Hacktoberfest team project. | React, FastAPI, Ollama |
+| [PyVoice Tutor](https://github.com/ayusdoge/pyvoice-tutor) · [demo](https://pyvoice-tutor.vercel.app) | Turns spoken English or Hinglish into Python and runs it in the browser | React, TypeScript, Pyodide |
+| [From Cursor to Cinema](https://github.com/ayusdoge/cursor-to-cinema) | A portfolio told as a scroll-driven short film | three.js, Vite |
+| [TokenScope](https://github.com/ayusdoge/TokenScope) · [demo](https://tokenscope-indol.vercel.app/) | Shows how text becomes tokens, IDs and feature vectors | React, Vite |
+| [MiniGoogle](https://github.com/ayusdoge/minigoogle-pageRankAlgorithm) | PageRank against keyword search, one iteration at a time | JavaScript |
+| [Morrow](https://github.com/ayusdoge/Morrow) · [demo](https://morrow-lilac.vercel.app) | Music player for your own audio files | JavaScript, IndexedDB |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayusdoge&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Tools
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**Code:** Python, JavaScript, TypeScript, Java, React, FastAPI, three.js
+**Creative:** After Effects, Photoshop, Blender
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ayusdoge&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Contact
 
----
-[![](https://komarev.com/ghpvc/?username=ayusdoge&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/ayush4127/) · [Instagram](https://instagram.com/ayusdoge)
