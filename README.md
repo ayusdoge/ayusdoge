@@ -20,4 +20,4 @@ First-year B.Tech Computer Science and AI student at Rishihood University, Sonip
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ayush4127/) · [Instagram](https://instagram.com/ayusdoge)
+[LinkedIn](https://www.linkedin.com/in/ayush4127/) · [Instagram](https://instagram.com/ayush4127_)
